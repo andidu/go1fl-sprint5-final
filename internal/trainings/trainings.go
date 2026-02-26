@@ -15,7 +15,7 @@ type Training struct {
 	Steps        int
 	TrainingType string
 	Duration     time.Duration
-	Personal     personaldata.Personal
+	personaldata.Personal
 }
 
 var IncorrectDataFormatError = errors.New("Incorrect data format")
